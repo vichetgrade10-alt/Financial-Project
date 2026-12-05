@@ -6,7 +6,7 @@
 
 **Tech stack:** Microsoft Excel · Power Query · PivotTables · PostgreSQL · SQL · Power BI · Power Query · DAX · Git/GitHub  
 **Analysis window:** 2023–2025 · **Illustrated dashboard selection:** 2025 · **Currency:** USD  
-**Project type:** Independent portfolio case study / demonstration dataset. Numbers describe the **modeled business**, not benefits or revenue earned by the project author.
+**Project type:** Independent portfolio case study / demonstration dataset.
 
 [Explore Excel](excel/README.md) · [Explore SQL](sql/README.md) · [Explore Power BI](powerbi/README.md) · [Architecture](docs/architecture.md) · [Controls and caveats](docs/evidence-and-validation.md) · [Interview guide](career/INTERVIEW_PREP.md)
 
